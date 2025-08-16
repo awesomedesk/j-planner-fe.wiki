@@ -1,6 +1,4 @@
-# 📅 J's Planner Frontend
-
-* [Home](https://github.com/awesomedesk/j-planner-fe/wiki)
+# [📅 J's Planner Frontend](https://github.com/awesomedesk/j-planner-fe/wiki)
 
 ## Used Skill
 
